@@ -1,3 +1,7 @@
+/*Desafio: Fazer uma calculadora IMC utilizando:
+        Scanner, if, else if
+        IMC = peso / altura x altura
+ */
 import java.util.Scanner;
 
 public class Main {
